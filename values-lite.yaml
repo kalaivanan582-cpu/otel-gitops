@@ -1,0 +1,16 @@
+opensearch:
+  enabled: false
+grafana:
+  enabled: false
+prometheus:
+  enabled: false
+
+components:
+  agent:
+    enabled: false
+  chatbot:
+    enabled: false
+  mcp:
+    enabled: false
+  load-generator:
+    enabled: false
